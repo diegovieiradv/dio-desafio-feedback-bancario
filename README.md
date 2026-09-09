@@ -43,4 +43,4 @@ Este é um desafio de **Engenharia de Prompts**. Não há necessidade de fronten
 
 ## Contexto Educacional
 
-Este projeto foi desenvolvido como parte de um desafio educacional da [DIO](https://www.dio.me/) (Digital Innovation One), voltado para o aprendizado de boas práticas na construção de prompts para inteligência artificial.
+Este projeto foi desenvolvido a partir de um desafio educacional da [DIO](https://www.dio.me/) (Digital Innovation One), voltado para o aprendizado na construção de prompts para inteligência artificial e boas praticas em usar a IA para nos auxiliar na produtividade.
